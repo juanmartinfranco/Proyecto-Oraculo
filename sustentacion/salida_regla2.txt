@@ -1,0 +1,8 @@
+================================================================
+Estudiante: Juan Martín  
+Variante 3 · Backtracking con temperatura · Regla 2
+Configuración elegida: rol=5  estrategia=2  formato=3  estilo=1  cierre=0  temperatura=0.3
+Precisión sobre las 100 instancias de búsqueda: 11.0%
+Consultas usadas: 1404 de 1500   hojas 7   podas 3
+================================================================
+config = {"cierre": 0, "rol": 5, "estrategia": 2, "formato": 3, "estilo": 1, "temperatura": 0.3}
